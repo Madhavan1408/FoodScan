@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --color-gold: #5A7D5F;
+  --color-royal-dark: #F8F6F2;
+  --color-royal-card: #ffffff;
+  --color-royal-border: #E5E1D8;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F8F6F2;
+  color: #3A3530;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 
+  -------------------------------------------------------------
+  NATURAL TONES DESIGN THEME OVERRIDES
+  Seamlessly skinning dark-designed classes to Earthy Soft Cream
+  -------------------------------------------------------------
+*/
+
+/* General elements & main structures */
+body, 
+.bg-\[\#070b14\],
+.bg-\[\#070b14\]\/90 {
+  background-color: #F8F6F2 !important;
+  color: #3A3530 !important;
+}
+
+/* Clearer background for input fields, search logs, inner elements */
+.bg-\[\#0a0f1d\],
+.bg-\[\#0a0f1d\]\/50 {
+  background-color: #F1EFE9 !important;
+}
+
+/* Cards & containers default white */
+.bg-\[\#131c31\] {
+  background-color: #ffffff !important;
+  border-color: #E5E1D8 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Borders */
+.border-\[\#202d49\],
+.border-slate-800 {
+  border-color: #E5E1D8 !important;
+}
+
+.border-b {
+  border-bottom-color: #EBE6DE !important;
+}
+
+/* Muted buttons / selections */
+.hover\:border-\[\#d4af37\]\/40:hover,
+.hover\:border-\[\#d4af37\]:hover {
+  border-color: rgba(90, 125, 95, 0.6) !important;
+}
+
+/* Standardize navbar header styling */
+header {
+  background-color: #FAF9F6 !important;
+  border-bottom: 1px solid #EBE6DE !important;
+  box-shadow: 0 4px 20px -2px rgba(84, 78, 70, 0.05) !important;
+}
+
+/* Input elements */
+input, select, textarea {
+  color: #3A3530 !important;
+  background-color: #F1EFE9 !important;
+  border-color: #DED9D0 !important;
+}
+input::placeholder {
+  color: #B5B0A8 !important;
+}
+
+/* Text selections colors */
+.text-slate-100 { color: #3A3530 !important; }
+.text-slate-200 { color: #4A443F !important; }
+.text-slate-300 { color: #4A443F !important; }
+.text-slate-400 { color: #8A847C !important; }
+.text-slate-500 { color: #8A847C !important; }
+
+/* Bold brand gold -> Earthy Forest Green */
+.text-\[\#d4af37\],
+.text-gold {
+  color: #5A7D5F !important;
+}
+
+.bg-\[\#d4af37\],
+.bg-gold {
+  background-color: #5A7D5F !important;
+  color: #ffffff !important;
+}
+
+.bg-\[\#d4af37\]\/10 {
+  background-color: rgba(90, 125, 95, 0.1) !important;
+}
+
+.bg-\[\#d4af37\]\/20 {
+  background-color: rgba(90, 125, 95, 0.15) !important;
+}
+
+.border-\[\#d4af37\],
+.border-\[\#d4af37\]\/20,
+.border-\[\#d4af37\]\/30,
+.border-\[\#d4af37\]\/40 {
+  border-color: #DED9D0 !important;
+}
+
+/* Logo Gradient Override */
+.from-\[\#f2c94c\].to-\[\#d4af37\] {
+  background-image: linear-gradient(to top right, #719E77, #5A7D5F) !important;
+}
+.from-\[\#f2c94c\].via-\[\#d4af37\].to-\[\#aa8c2c\] {
+  background-image: linear-gradient(to right, #4A684E, #5A7D5F, #364D39) !important;
+}
+
+/* Dynamic custom status overrides matching the clean natural design */
+/* SEVERE / AVOID Warning Badge style rewrite */
+.bg-red-950,
+.bg-red-950\/40 {
+  background-color: #FDF2F0 !important;
+  color: #C45A3D !important;
+  border-color: #F5D8D0 !important;
+}
+.text-red-400,
+.text-red-500 {
+  color: #C45A3D !important;
+}
+.border-red-500\/30,
+.border-red-500\/25,
+.border-red-500\/20 {
+  border-color: #F5D8D0 !important;
+}
+
+/* MODERATE Warnings Style Rewrite */
+.bg-amber-950,
+.bg-amber-950\/40 {
+  background-color: #FDF4E7 !important;
+  color: #D47A22 !important;
+  border-color: #F5E2C4 !important;
+}
+.text-amber-400,
+.text-amber-500 {
+  color: #D47A22 !important;
+}
+.border-amber-500\/30,
+.border-amber-500\/25,
+.border-amber-500\/20 {
+  border-color: #F5E2C4 !important;
+}
+
+/* SAFE food category style rewrite */
+.bg-emerald-950,
+.bg-emerald-950\/40 {
+  background-color: #E8F0E7 !important;
+  color: #3D7844 !important;
+  border-color: #D0E3D2 !important;
+}
+.text-green-400,
+.text-emerald-400 {
+  color: #3D7844 !important;
+}
+
+/* Side navigation lists active state */
+.bg-gradient-to-r.from-\[\#d4af37\]\/20.to-transparent {
+  background-image: linear-gradient(to right, rgba(90, 125, 95, 0.15), transparent) !important;
+  border-left-color: #5A7D5F !important;
+}
+
+/* Accent Tip Box (e.g. Safer Tip context container) */
+/* Map to a solid forest green style block with white text */
+.bg-gradient-to-br.from-emerald-900\/50 {
+  background: #5A7D5F !important;
+  color: #ffffff !important;
+}
+.bg-gradient-to-br.from-emerald-900\/50 * {
+  color: #ffffff !important;
+}
+
+/* Bottom clinician medical disclaimer footer border */
+.border-dashed {
+  border-style: dashed !important;
+  border-color: #DED9D0 !important;
+  background-color: #EDEAE4 !important;
+}
+
+/* Hover effects matching forest green */
+.hover\:bg-[#4A684E]:hover,
+button.bg-\[\#d4af37\]:hover,
+button.text-\[\#070b14\]:hover {
+  background-color: #4A684E !important;
+  color: #ffffff !important;
+}
+
+/* Selection colour matching forest green */
+::selection {
+  background-color: #5A7D5F !important;
+  color: #ffffff !important;
+}
+
+/* Scrollbar styles matching the earthy natural theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F6F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #DED9D0;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5A7D5F;
+}
+

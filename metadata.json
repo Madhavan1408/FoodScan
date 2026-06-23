@@ -1,0 +1,11 @@
+{
+  "name": "NutriGuard AI",
+  "description": "Multilingual clinical food scanner and ingredient safety advisor, integrated with Sarvam AI for voice translation and speech synthesis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
